@@ -1,0 +1,3 @@
+¿Qué es GitHub?
+
+GitHub es un centro, red social, área de trabajo, base de desarrollo de muchos proyectos, GitHub nos permite guardar el respaldo de nuestros proyectos en la nube, nos permite tener colaboradores que puedan acceder a estos proyectos para trabajar en conjunto, hay muchos proyectos incluso programas de código abierto para uso del publico que podemos encontrar en GitHub como la biblioteca de código que puede ser, y también GitHub nos permite hacer cosas como programar un reléase de la actualización de un programa y hostear una pagina en red. 
